@@ -2,7 +2,7 @@ module github.com/myelophone/goserver-template
 
 go 1.27.5
 
-require github.com/myelophone/goserver v0.9.1
+require github.com/myelophone/goserver v0.10.1
 
 require (
 	github.com/andybalholm/brotli v1.3.0 // indirect
@@ -20,7 +20,7 @@ require (
 	github.com/quic-go/qpack v0.6.0 // indirect
 	github.com/rs/xid v1.6.0 // indirect
 	github.com/tam7t/hpkp v0.0.0-20160821193359-2b70b4024ed5 // indirect
-	github.com/tdewolff/minify/v2 v2.25.0 // indirect
+	github.com/tdewolff/minify/v2 v2.25.1 // indirect
 	github.com/tdewolff/parse/v2 v2.25.0 // indirect
 	golang.org/x/crypto v0.62.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
