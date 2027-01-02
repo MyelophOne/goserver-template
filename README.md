@@ -204,6 +204,10 @@ See [goserver configuration](https://github.com/myelophone/goserver/blob/main/RE
 | `task web:clean`                       | Remove generated distribution, bindings/imports and audit reports. |
 | `task profile`                         | Build with web `Server-Timing` profiling enabled.                  |
 | `task format`, `task vet`, `task test` | Format, analyze and test your Go code.                             |
+| `task critic`                          | Run the Go Critic version pinned in `go.mod`.                    |
+| `task loadtest`                        | Benchmark the running local server with Bombardier.              |
+
+With Bombardier on your `PATH` and the server running on `localhost:8080`, `task loadtest` sends 500,000 requests each to `/` and `/healthz`, then tests `/` for 3 minutes with a 3,500 requests/sec limit. For a shorter run, use `task loadtest N=1000 RPS=100 DURATION=10s`. Enable web or register a `GET /` route to benchmark a successful response at `/`.
 
 `setup:client` and `setup:tailwind` are compatibility aliases for `task setup`. Builders are installed into the user cache, not into a new local `web/system`. Set `MYELOPHONE_TOOLCHAIN_CACHE` to change the cache root. Local tool configuration overrides get their own cache fingerprint.
 
